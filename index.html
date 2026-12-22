@@ -91,7 +91,7 @@ html[lang=en] .pt,html:not([lang=en]) .en{display:none!important}
 <div><h1>Maria Luisa Saturnino</h1>
 <p class="pt">Desenvolvedora full stack e estudante de Ciência da Computação na UFRJ. Trabalho do front ao back, e banco de dados é a minha parte favorita.</p>
 <p class="en">Full stack developer and Computer Science student at UFRJ, in Rio de Janeiro. I work across the front end and back end, and databases are my favorite part.</p>
-<div class="acts"><a class="btn" href="#projetos"><span class="pt">Ver projetos</span><span class="en">See projects</span></a><a class="btn pt" href="curriculo.pdf?v=4" target="_blank" rel="noopener"><svg><use href="#doc"/></svg>Currículo</a><a class="btn en" href="resume.pdf?v=4" target="_blank" rel="noopener"><svg><use href="#doc"/></svg>Resume</a><a class="btn" href="https://github.com/marialuisasaturnino"><svg><use href="#gh"/></svg>GitHub</a><a class="btn" href="https://www.linkedin.com/in/maria-luisa-saturnino"><svg><use href="#li"/></svg>LinkedIn</a></div></div>
+<div class="acts"><a class="btn" href="#projetos"><span class="pt">Ver projetos</span><span class="en">See projects</span></a><a class="btn pt" href="curriculo.html" target="_blank" rel="noopener"><svg><use href="#doc"/></svg>Currículo</a><a class="btn en" href="resume.html" target="_blank" rel="noopener"><svg><use href="#doc"/></svg>Resume</a><a target="_blank" rel="noopener" class="btn" href="https://github.com/marialuisasaturnino"><svg><use href="#gh"/></svg>GitHub</a><a target="_blank" rel="noopener" class="btn" href="https://www.linkedin.com/in/maria-luisa-saturnino"><svg><use href="#li"/></svg>LinkedIn</a></div></div>
 <div class="er">
 <a class="t" href="#contato"><b>maria_luisa</b><div class="pt">Ciência da Computação</div><div class="en">Computer Science</div><div>UFRJ</div><div>Rio de Janeiro</div></a>
 <div class="h" aria-hidden="true"><i>1</i><i>N</i></div>
@@ -179,7 +179,7 @@ footer h2{margin-bottom:10px}footer p{color:var(--hs);max-width:56ch;margin:auto
 <h2><span class="pt">Vamos conversar</span><span class="en">Get in touch</span></h2>
 <p class="pt">Aberta a trabalhos freelance e de meio período, remotos ou híbridos, em desenvolvimento ou suporte técnico.</p>
 <p class="en">Open to freelance and part-time work, remote or hybrid, in development or IT support.</p>
-<div class="ic"><a href="mailto:marialuisagasaturnino@gmail.com" aria-label="E-mail" title="E-mail"><svg><use href="#mail"/></svg></a><a href="https://github.com/marialuisasaturnino" aria-label="GitHub" title="GitHub"><svg><use href="#gh"/></svg></a><a href="https://www.linkedin.com/in/maria-luisa-saturnino" aria-label="LinkedIn" title="LinkedIn"><svg><use href="#li"/></svg></a></div>
+<div class="ic"><a target="_blank" rel="noopener" href="mailto:marialuisagasaturnino@gmail.com" aria-label="E-mail" title="E-mail"><svg><use href="#mail"/></svg></a><a target="_blank" rel="noopener" href="https://github.com/marialuisasaturnino" aria-label="GitHub" title="GitHub"><svg><use href="#gh"/></svg></a><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/maria-luisa-saturnino" aria-label="LinkedIn" title="LinkedIn"><svg><use href="#li"/></svg></a></div>
 </div></footer>
 
 <script>{
@@ -210,7 +210,7 @@ const projects=[
  t:['React Native','Expo','Express','PostgreSQL'],u:G+'Pequenos-Projetos-com-React'}];
 $('plist').innerHTML=projects.map((p,i)=>`<article class="pj"><h3><button type="button" aria-expanded="false" aria-controls="p${i}"><span>${two(p.n)}<small>${two(p.s)}</small></span><span class="kind">${two(p.k)}</span><span class="arr"><svg><use href="#chev"/></svg></span></button></h3>
 <div class="fold" id="p${i}"><div><div class="bd${p.db?' solo':''}">${p.img?`<img class="${p.tall?'tall':''}" src="${p.img}" alt="${p.alt}">`:`<div class="db">${p.db.map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('')}</div>`}
-<div class="txt"><p>${two(p.d)}</p>${p.did?`<h4>${two(['O que eu fiz','What I did'])}</h4><ul>${p.did.map(x=>`<li>${two(x)}</li>`).join('')}</ul>`:''}<div class="tags">${p.t.map(x=>`<span>${x}</span>`).join('')}</div><a class="btn go" href="${p.u}"><svg><use href="#code"/></svg>${two(['Ver código','View code'])}</a></div></div></div></div></article>`).join('');
+<div class="txt"><p>${two(p.d)}</p>${p.did?`<h4>${two(['O que eu fiz','What I did'])}</h4><ul>${p.did.map(x=>`<li>${two(x)}</li>`).join('')}</ul>`:''}<div class="tags">${p.t.map(x=>`<span>${x}</span>`).join('')}</div><a target="_blank" rel="noopener" class="btn go" href="${p.u}"><svg><use href="#code"/></svg>${two(['Ver código','View code'])}</a></div></div></div></div></article>`).join('');
 $('plist').addEventListener('click',e=>{const b=e.target.closest('h3 button');if(b)b.setAttribute('aria-expanded',b.closest('.pj').classList.toggle('on'))});
 
 const xp=[
