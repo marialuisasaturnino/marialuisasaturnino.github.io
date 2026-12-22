@@ -91,7 +91,7 @@ html[lang=en] .pt,html:not([lang=en]) .en{display:none!important}
 <div><h1>Maria Luisa Saturnino</h1>
 <p class="pt">Desenvolvedora full stack e estudante de Ciência da Computação na UFRJ. Trabalho do front ao back, e banco de dados é a minha parte favorita.</p>
 <p class="en">Full stack developer and Computer Science student at UFRJ, in Rio de Janeiro. I work across the front end and back end, and databases are my favorite part.</p>
-<div class="acts"><a class="btn" href="#projetos"><span class="pt">Ver projetos</span><span class="en">See projects</span></a><a class="btn pt" href="curriculo.pdf" target="_blank" rel="noopener"><svg><use href="#doc"/></svg>Currículo</a><a class="btn en" href="resume.pdf" target="_blank" rel="noopener"><svg><use href="#doc"/></svg>Resume</a><a class="btn" href="https://github.com/marialuisasaturnino"><svg><use href="#gh"/></svg>GitHub</a><a class="btn" href="https://www.linkedin.com/in/maria-luisa-saturnino"><svg><use href="#li"/></svg>LinkedIn</a></div></div>
+<div class="acts"><a class="btn" href="#projetos"><span class="pt">Ver projetos</span><span class="en">See projects</span></a><a class="btn pt" href="curriculo.pdf?v=2" target="_blank" rel="noopener"><svg><use href="#doc"/></svg>Currículo</a><a class="btn en" href="resume.pdf?v=2" target="_blank" rel="noopener"><svg><use href="#doc"/></svg>Resume</a><a class="btn" href="https://github.com/marialuisasaturnino"><svg><use href="#gh"/></svg>GitHub</a><a class="btn" href="https://www.linkedin.com/in/maria-luisa-saturnino"><svg><use href="#li"/></svg>LinkedIn</a></div></div>
 <div class="er">
 <a class="t" href="#contato"><b>maria_luisa</b><div class="pt">Ciência da Computação</div><div class="en">Computer Science</div><div>UFRJ</div><div>Rio de Janeiro</div></a>
 <div class="h" aria-hidden="true"><i>1</i><i>N</i></div>
@@ -135,15 +135,15 @@ html[lang=en] .pt,html:not([lang=en]) .en{display:none!important}
 .xp{background:var(--tint);border-radius:28px;transition:background .35s}
 .ed{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-bottom:48px}
 .ed div{background:var(--deep);color:#fff;border-radius:14px;padding:26px 28px;transition:transform .3s,box-shadow .3s}.ed p{color:#cfdaf6;font-size:15px;margin-top:6px}
-.tl{--x:44px;display:grid;gap:18px}
+.tl{--x:46px;--d:27px;display:grid;gap:18px}
 .tl li{position:relative;padding-left:var(--x)}
-.tl li::after{content:"";position:absolute;left:9px;top:50%;height:calc(100% + 18px);width:3px;background:var(--hb)}.tl li:last-child::after{display:none}
-.tl li::before{content:"";position:absolute;z-index:1;left:0;top:calc(50% - 10.5px);width:21px;height:21px;border-radius:50%;background:var(--card);border:5px solid var(--blue);transition:background .3s}
+.tl li::after{content:"";position:absolute;left:calc((var(--d) - 3px)/2);top:50%;height:calc(100% + 18px);width:3px;background:var(--hb)}.tl li:last-child::after{display:none}
+.tl li::before{content:"";position:absolute;z-index:1;box-sizing:border-box;left:0;top:calc(50% - var(--d)/2);width:var(--d);height:var(--d);border-radius:50%;background:var(--card);border:5px solid var(--blue);transition:background .3s}
 .tl .c{background:var(--card);border-radius:14px;padding:22px 26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;transition:transform .3s,box-shadow .3s,background .35s}
 .tl .c:hover,.ed div:hover{transform:translateY(-4px);box-shadow:0 16px 36px var(--sh)}.tl li:hover::before{background:var(--blue)}
 .tl .w{color:var(--blue);font-weight:700;font-size:15px}.tl p{grid-column:1/-1;font-size:15px;color:var(--soft);margin-top:6px;max-width:75ch}
 .tl time{font-size:14px;font-weight:700;background:var(--tint);border-radius:9px;padding:5px 14px;height:max-content;white-space:nowrap}
-@media(max-width:600px){.tl{--x:34px}.tl .c{grid-template-columns:minmax(0,1fr);padding:18px 20px}.tl time{justify-self:start;margin-top:6px}.xp{border-radius:22px}}
+@media(max-width:600px){.tl{--x:36px;--d:23px}.tl .c{grid-template-columns:minmax(0,1fr);padding:18px 20px}.tl time{justify-self:start;margin-top:6px}.xp{border-radius:22px}}
 </style>
 <section class="xp" id="experiencia"><div class="in">
 <h2><span class="pt">Formação e experiência</span><span class="en">Education and experience</span></h2>
@@ -214,11 +214,11 @@ $('plist').innerHTML=projects.map((p,i)=>`<article class="pj"><h3><button type="
 $('plist').addEventListener('click',e=>{const b=e.target.closest('h3 button');if(b)b.setAttribute('aria-expanded',b.closest('.pj').classList.toggle('on'))});
 
 const xp=[
-[['Assessora de vendas','Sales associate'],'EJCM',['Desde out/2026','Since Oct 2026'],['Entrei na empresa júnior em set/2026. Atuo em vendas e participo do desenvolvimento do site da EJCM, um projeto interno.','I joined this student-run company in Sep 2026. I work in sales and contribute to the development of its website, an internal project.']],
+[['Assessora de vendas','Sales associate'],'EJCM',['Desde out/2026','Since Oct 2026'],['Entrei na empresa júnior em set/2026. Envio propostas comerciais e participo do desenvolvimento do site da EJCM, um projeto interno.','I joined this student-run company in Sep 2026. I send business proposals and contribute to the development of its website, an internal project.']],
 [['Membro do Centro Acadêmico de Informática','Member of the Informatics Student Union'],'UFRJ',['Desde 2026','Since 2026'],['Faço parte do centro acadêmico do meu curso.',"I'm part of the student union of my program."]],
-[['Estagiária de suporte técnico','IT support intern'],'UFCI/RJ',['set/2024 a nov/2025','Sep 2024 to Nov 2025'],['Prestei suporte técnico aos servidores da Divisão de Extensão.',"Provided technical support to the Extension Division's staff."]],
-[['Monitora de banco de dados','Database teaching assistant'],'UFCI/RJ',['2025','2025'],['Apoiei estudantes da disciplina durante todo o ano letivo.','Supported students in the course throughout the school year.']],
-[['Bolsista de iniciação científica, Meninas na Robótica','Research scholarship holder, Girls in Robotics'],'UFCI/RJ',['jun/2025 a nov/2025','Jun 2025 to Nov 2025'],['Ensinei eletrônica básica e Arduino a alunas do ensino fundamental.','Taught basic electronics and Arduino to elementary and middle school girls.']],
+[['Estagiária de suporte técnico','IT support intern'],'UFCI/RJ',['set/2024 a nov/2025','Sep 2024 to Nov 2025'],['Atendi de 2 a 3 servidores por dia na Divisão de Extensão, com configuração de e-mail, planilhas e organização.',"Supported 2 to 3 staff members a day in the Extension Division with email setup, spreadsheets and organization."]],
+[['Monitora de banco de dados','Database teaching assistant'],'UFCI/RJ',['2025','2025'],['Atendi alunos toda semana durante o ano letivo, com mais procura nas semanas de prova.','Helped students every week throughout the school year, with higher demand during exam weeks.']],
+[['Bolsista de iniciação científica, Meninas na Robótica','Research scholarship holder, Girls in Robotics'],'UFCI/RJ',['jun/2025 a nov/2025','Jun 2025 to Nov 2025'],['Em uma equipe de 6 pessoas, fui uma das 3 bolsistas e ensinei eletrônica básica e Arduino a alunas do ensino fundamental.','On a team of 6, I was one of 3 scholarship holders and taught basic electronics and Arduino to elementary and middle school girls.']],
 [['Projeto Divulgação da Extensão','Extension outreach project'],'UFCI/RJ',0,['Apresentei a extensão da instituição em visitas às turmas, nas redes sociais e em um site.',"Presented the institution's community outreach programs through class visits, social media and a website."]],
 [['Quiosque de Informática','Computer kiosk'],'UFCI/RJ',0,['Cuidei da manutenção dos computadores e ajudei os alunos a usá-los.','Maintained the computers and helped students use them.']]];
 $('xlist').innerHTML=xp.map(([r,w,d,t])=>`<li><div class="c"><div><h3>${two(r)}</h3><span class="w">${w}</span></div>${d?`<time>${two(d)}</time>`:''}<p>${two(t)}</p></div></li>`).join('');
