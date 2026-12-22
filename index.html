@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maria Luisa Saturnino</title>
+<meta name="claude:search" content="Personal portfolio website of a full stack developer and Computer Science student. Blue page in Portuguese and English with a light and a dark mode. Opens with a database diagram, then an expandable list of projects with screenshots, a timeline of experience, skills and contact icons.">
+<style>
+@font-face{font-family:Montserrat;src:url(montserrat.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Raleway;src:url(raleway.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--hero:#d6e3ff;--hi:#081638;--hs:#2f4170;--hb:#7d9ade;--deep:#0b1d4b;--bg:#fff;--card:#fff;--tint:#eaf0fe;--ink:#0c1a3d;--soft:#46547a;--line:#d3dcf2;--blue:#16388f;--on:#fff;--sh:rgb(8 22 56/.16);--tb:#fff;--th:#16388f;--thi:#fff;--ti:#0c1a3d;--tl:#dbe4f8}
+:root[data-mode=dark]{color-scheme:dark;--hero:#081638;--hi:#fff;--hs:#cfdaf6;--hb:#5f7fcb;--deep:#050d24;--bg:#050d24;--card:#0d1a3b;--tint:#122350;--ink:#e9eefb;--soft:#aab8db;--line:#223566;--blue:#9dbbff;--on:#071026;--sh:rgb(0 0 0/.5);--tb:#12224d;--th:#bfd1ff;--thi:#0c1a3d;--ti:#e9eefb;--tl:#2a3f78}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.65 Raleway,"Segoe UI",sans-serif;font-feature-settings:"lnum";overflow-x:clip;transition:background .35s,color .35s}
+.in{max-width:1120px;margin:auto;padding-inline:clamp(18px,4vw,40px)}
+h1,h2,h3,h4,p,ul{margin:0}h1,h2,h3,h4,.t b,.pj h3 button{font-family:Montserrat,"Segoe UI",sans-serif}.pj small,.pj .kind{font-family:Raleway,"Segoe UI",sans-serif}ul{padding:0;list-style:none}
+h1{font-size:clamp(38px,5.6vw,60px);line-height:1.12;font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.8vw,40px);line-height:1.2;font-weight:700;margin-bottom:32px}
+h3{font-size:20px;line-height:1.35;font-weight:700}h4{font-size:16px;font-weight:700}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}svg{width:22px;height:22px;flex:none}
+:focus-visible{outline:3px solid #7fa4ff;outline-offset:3px}
+section{padding-block:clamp(56px,8vw,96px)}
+html[lang=en] .pt,html:not([lang=en]) .en{display:none!important}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:0 22px;border-radius:9px;border:1.5px solid transparent;text-decoration:none;font-weight:700;transition:transform .25s,box-shadow .25s,background .25s,color .25s,border-color .25s}
+.btn:hover{transform:translateY(-3px)}.btn:active{transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg style="display:none" aria-hidden="true">
+<symbol id="mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.5 8 6 8-6"/></g></symbol>
+<symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.26-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.39.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2"/></symbol>
+<symbol id="li" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm2.1 3.2a1.6 1.6 0 1 1 0 3.2 1.6 1.6 0 0 1 0-3.2M5.7 10.6h2.8V18H5.7zm4.5 0h2.7v1c.4-.7 1.3-1.2 2.4-1.2 2.4 0 2.9 1.5 2.9 3.5V18h-2.8v-3.6c0-.9 0-1.9-1.2-1.9s-1.3.9-1.3 1.9V18h-2.7z"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.5M12 19.500V21M3 12h1.500M19.500 12H21M5.600 5.600l1.100 1.100M17.300 17.300l1.100 1.100M5.600 18.400l1.100-1.100M17.300 6.700l1.100-1.100"/></g></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zm0 0v5h5M9 13h6M9 17h6"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8.500 7-5 5 5 5m7-10 5 5-5 5"/></symbol>
+</svg>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--hero);color:var(--hi);transition:background .35s,color .35s}
+.bar .in{display:flex;align-items:center;gap:6px;padding-block:12px}
+.bar a{text-decoration:none;font-weight:600;font-size:15px;padding:9px 14px;border-radius:9px;transition:background .25s}
+.bar a:hover{background:rgb(110 145 230/.25)}
+.ctl{margin-left:auto;display:flex;align-items:center;gap:12px}
+.sw{position:relative;width:70px;height:36px;padding:0;border:0;border-radius:99px;background:#24407f;transition:background .3s,box-shadow .3s}
+.sw:hover,.lg:hover{box-shadow:0 0 0 4px rgb(127 164 255/.28)}
+.sw svg{position:absolute;top:9px;width:18px;height:18px;color:#cfdcff}.sw .a{left:9px}.sw .b{right:9px}
+.sw i{position:absolute;top:4px;left:4px;width:28px;height:28px;border-radius:50%;background:#fff;box-shadow:0 2px 8px rgb(0 0 0/.35);transition:transform .35s cubic-bezier(.5,1.500,.5,1);z-index:1}
+.sw .a{z-index:2;color:#0b1d4b}.sw svg{pointer-events:none}.sw[aria-checked=true] i{transform:translateX(34px)}
+.sw[aria-checked=true] .a{color:#cfdcff}.sw[aria-checked=true] .b{z-index:2;color:#0b1d4b}
+.lg{width:44px;height:36px;border-radius:9px;border:1.5px solid var(--hb);background:none;font-size:14px;font-weight:700;padding:0;transition:box-shadow .3s}
+@media(max-width:760px){.bar nav{display:none}.bar .me{display:block!important}}
+.me{display:none;font-weight:700}
+</style>
+<header class="bar"><div class="in">
+<span class="me">Maria Luisa</span>
+<nav aria-label="Menu">
+<a href="#projetos"><span class="pt">Projetos</span><span class="en">Projects</span></a>
+<a href="#experiencia"><span class="pt">Experiência</span><span class="en">Experience</span></a>
+<a href="#habilidades"><span class="pt">Habilidades</span><span class="en">Skills</span></a>
+<a href="#contato"><span class="pt">Contato</span><span class="en">Contact</span></a>
+</nav>
+<div class="ctl">
+<button class="lg" id="lang" type="button" aria-label="Mudar idioma / Change language"><span class="pt">EN</span><span class="en">PT</span></button>
+<button class="sw" id="theme" type="button" role="switch" aria-checked="false" aria-label="Modo escuro / Dark mode"><i></i><svg class="a"><use href="#sun"/></svg><svg class="b"><use href="#moon"/></svg></button>
+</div></div></header>
+
+<style>
+.hero{background:var(--hero);color:var(--hi);border-radius:0 0 28px 28px;transition:background .35s,color .35s}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,410px);gap:clamp(40px,6vw,80px);align-items:center;padding-block:clamp(40px,7vw,88px) clamp(56px,8vw,104px)}
+.hero p{font-size:18px;color:var(--hs);margin-top:20px;max-width:42ch}
+.acts{display:flex;flex-wrap:wrap;gap:9px;margin-top:32px}.acts .btn{padding:0 15px}
+.acts .btn{border-color:var(--hb)}.acts .btn:first-child{background:var(--blue);color:var(--on);border-color:var(--blue)}
+.acts .btn:hover{box-shadow:0 12px 28px var(--sh),0 0 0 4px rgb(127 164 255/.25);border-color:var(--blue)}
+.er{display:grid;grid-template-columns:minmax(0,1fr) 50px minmax(0,1fr);grid-template-rows:auto 42px auto}
+.t{background:var(--tb);color:var(--ti);border-radius:9px;overflow:hidden;text-decoration:none;font-size:13.5px;line-height:1.35;font-weight:600;box-shadow:0 8px 20px var(--sh);transition:transform .28s,box-shadow .28s}
+.t:hover{transform:translateY(-4px);box-shadow:0 14px 28px var(--sh),0 0 0 3px rgb(127 164 255/.45)}
+.t b{display:block;background:var(--th);color:var(--thi);padding:6px 12px;font-weight:700}
+.t div{padding:5px 12px}.t div+div{border-top:1px solid var(--tl)}
+.h,.v{position:relative;font-size:11px;line-height:1;font-weight:700;color:var(--hs)}
+.h::before,.v::before{content:"";position:absolute;background:var(--hb)}
+.h::before{left:0;right:0;top:calc(50% - 1px);height:2px}.v::before{top:0;bottom:0;left:calc(50% - 1px);width:2px}
+.h i,.v i{position:absolute;font-style:normal}
+.h i{bottom:calc(50% + 4px)}.h i:first-child{left:5px}.h i:last-child{right:5px}
+.v i{left:calc(50% + 6px)}.v i:first-child{top:5px}.v i:last-child{bottom:5px}
+@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr)}.er{max-width:410px}}
+</style>
+<div class="hero"><div class="in">
+<div><h1>Maria Luisa Saturnino</h1>
+<p class="pt">Desenvolvedora full stack e estudante de Ciência da Computação na UFRJ. Trabalho do front ao back, e banco de dados é a minha parte favorita.</p>
+<p class="en">Full stack developer and Computer Science student at UFRJ, in Rio de Janeiro. I work across the front end and back end, and databases are my favorite part.</p>
+<div class="acts"><a class="btn" href="#projetos"><span class="pt">Ver projetos</span><span class="en">See projects</span></a><a class="btn pt" href="curriculo.pdf" target="_blank" rel="noopener"><svg><use href="#doc"/></svg>Currículo</a><a class="btn en" href="resume.pdf" target="_blank" rel="noopener"><svg><use href="#doc"/></svg>Resume</a><a class="btn" href="https://github.com/marialuisasaturnino"><svg><use href="#gh"/></svg>GitHub</a><a class="btn" href="https://www.linkedin.com/in/maria-luisa-saturnino"><svg><use href="#li"/></svg>LinkedIn</a></div></div>
+<div class="er">
+<a class="t" href="#contato"><b>maria_luisa</b><div class="pt">Ciência da Computação</div><div class="en">Computer Science</div><div>UFRJ</div><div>Rio de Janeiro</div></a>
+<div class="h" aria-hidden="true"><i>1</i><i>N</i></div>
+<a class="t" href="#experiencia"><b><span class="pt">experiencia</span><span class="en">experience</span></b><div>EJCM</div><div>UFCI/RJ</div><div class="pt">Centro Acadêmico</div><div class="en">Student Union</div></a>
+<div class="v" aria-hidden="true"><i>N</i><i>N</i></div><div></div><div class="v" aria-hidden="true"><i>1</i><i>N</i></div>
+<a class="t" href="#habilidades"><b><span class="pt">habilidade</span><span class="en">skill</span></b><div>SQL, Java, C</div><div>React, Node.js</div><div class="pt">Liderança</div><div class="en">Leadership</div></a>
+<div class="h" aria-hidden="true"><i>N</i><i>N</i></div>
+<a class="t" href="#projetos"><b><span class="pt">projeto</span><span class="en">project</span></b><div>STYLE</div><div class="pt">Jogo em C</div><div class="en">Game in C</div><div>Elektro API</div></a>
+</div></div></div>
+
+<main>
+<style>
+.pj{background:var(--card);border:1.5px solid var(--line);border-radius:14px;margin-bottom:16px;transition:box-shadow .3s,border-color .3s,background .35s}
+.pj:hover,.pj.on{box-shadow:0 14px 36px var(--sh);border-color:var(--blue)}
+.pj h3{margin:0}
+.pj h3 button{display:grid;grid-template-columns:minmax(0,1fr) auto 44px;gap:4px 20px;align-items:center;width:100%;text-align:left;background:none;border:0;border-radius:14px;padding:20px 22px 20px 28px;font-size:21px;font-weight:700}
+.pj small{display:block;font-size:15px;font-weight:500;color:var(--soft);margin-top:2px}
+.pj .kind{font-size:14px;font-weight:600;color:var(--blue);background:var(--tint);border-radius:9px;padding:5px 14px;white-space:nowrap}
+.arr{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--tint);color:var(--blue);transition:transform .35s,background .25s,color .25s}
+.pj button:hover .arr,.on .arr{background:var(--blue);color:var(--on)}.on .arr{transform:rotate(180deg)}
+.fold{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .4s,visibility .4s}.on .fold{grid-template-rows:1fr;visibility:visible}.fold>div{overflow:hidden}
+.bd{display:grid;grid-template-columns:minmax(0,1.050fr) minmax(0,1fr);gap:30px;padding:6px 28px 28px}
+.bd.solo{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.bd img{display:block;width:100%;max-height:420px;object-fit:cover;object-position:top;border-radius:10px;border:1.5px solid var(--line)}
+.bd img.tall{object-fit:contain;background:#f3e6f7}
+.bd ul{margin:8px 0 16px}.bd li{position:relative;padding-left:20px;margin-bottom:6px;font-size:15px;line-height:1.6}
+.bd li::before{content:"";position:absolute;left:2px;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--blue)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags>span{font-size:14px;line-height:1.3;font-weight:600;background:var(--tint);border-radius:9px;padding:6px 13px}
+.txt{display:flex;flex-direction:column}.txt>p{margin-bottom:14px;font-size:15px}
+.go{align-self:flex-end;margin-top:22px;background:var(--blue);color:var(--on)}.go:hover{box-shadow:0 12px 26px var(--sh),0 0 0 5px var(--tint)}
+.db{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-content:start;font-size:13px;line-height:1.5}
+.db div{border:1.5px solid var(--line);border-radius:9px;overflow:hidden}.db b{display:block;background:var(--tint);padding:6px 12px;overflow-wrap:anywhere}.db span{display:block;padding:7px 12px;color:var(--soft);overflow-wrap:anywhere}
+@media(max-width:760px){.bd,.bd.solo{grid-template-columns:minmax(0,1fr);padding:4px 18px 20px}.pj h3 button{grid-template-columns:minmax(0,1fr) 44px;padding:16px 16px 16px 20px;font-size:19px}.pj .kind{display:none}}
+</style>
+<section id="projetos"><div class="in">
+<h2><span class="pt">Projetos</span><span class="en">Projects</span></h2>
+<div id="plist"></div>
+</div></section>
+
+<style>
+.xp{background:var(--tint);border-radius:28px;transition:background .35s}
+.ed{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-bottom:48px}
+.ed div{background:var(--deep);color:#fff;border-radius:14px;padding:26px 28px;transition:transform .3s,box-shadow .3s}.ed p{color:#cfdaf6;font-size:15px;margin-top:6px}
+.tl{--x:44px;display:grid;gap:18px}
+.tl li{position:relative;padding-left:var(--x)}
+.tl li::after{content:"";position:absolute;left:9px;top:50%;height:calc(100% + 18px);width:3px;background:var(--hb)}.tl li:last-child::after{display:none}
+.tl li::before{content:"";position:absolute;z-index:1;left:0;top:calc(50% - 10.5px);width:21px;height:21px;border-radius:50%;background:var(--card);border:5px solid var(--blue);transition:background .3s}
+.tl .c{background:var(--card);border-radius:14px;padding:22px 26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;transition:transform .3s,box-shadow .3s,background .35s}
+.tl .c:hover,.ed div:hover{transform:translateY(-4px);box-shadow:0 16px 36px var(--sh)}.tl li:hover::before{background:var(--blue)}
+.tl .w{color:var(--blue);font-weight:700;font-size:15px}.tl p{grid-column:1/-1;font-size:15px;color:var(--soft);margin-top:6px;max-width:75ch}
+.tl time{font-size:14px;font-weight:700;background:var(--tint);border-radius:9px;padding:5px 14px;height:max-content;white-space:nowrap}
+@media(max-width:600px){.tl{--x:34px}.tl .c{grid-template-columns:minmax(0,1fr);padding:18px 20px}.tl time{justify-self:start;margin-top:6px}.xp{border-radius:22px}}
+</style>
+<section class="xp" id="experiencia"><div class="in">
+<h2><span class="pt">Formação e experiência</span><span class="en">Education and experience</span></h2>
+<div class="ed">
+<div><h3><span class="pt">Ciência da Computação, UFRJ</span><span class="en">BSc in Computer Science, UFRJ</span></h3><p class="pt">Bacharelado, 2026 a 2031 (previsão)</p><p class="en">2026 to 2031 (expected)</p></div>
+<div><h3><span class="pt">Técnico em Informática, UFCI/RJ</span><span class="en">Technical Diploma in Informatics, UFCI/RJ</span></h3><p class="pt">2023 a 2025, no antigo CEFET/RJ</p><p class="en">2023 to 2025, formerly CEFET/RJ</p></div>
+</div>
+<ul class="tl" id="xlist"></ul>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px;margin-bottom:56px}
+.sk h3{margin-bottom:12px}.sk .tags>span{font-size:15px;padding:8px 16px;transition:transform .25s,background .25s,color .25s}.sk .tags>span:hover{transform:translateY(-3px);background:var(--blue);color:var(--on)}
+.so{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.so div{border:1.5px solid var(--line);border-radius:14px;padding:22px 26px;transition:transform .3s,box-shadow .3s,border-color .3s}.so div:hover{transform:translateY(-4px);box-shadow:0 14px 32px var(--sh);border-color:var(--blue)}
+.so p{font-size:15px;color:var(--soft);margin-top:6px}
+.sub{font-size:24px;margin-bottom:20px}
+@media(max-width:700px){.sk,.so{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--hero);color:var(--hi);border-radius:28px 28px 0 0;padding-block:56px;text-align:center;transition:background .35s}
+footer h2{margin-bottom:10px}footer p{color:var(--hs);max-width:56ch;margin:auto}
+.ic{display:flex;justify-content:center;gap:18px;margin-top:28px}
+.ic a{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;border:1.5px solid var(--hb);transition:transform .28s,background .28s,color .28s,box-shadow .28s}
+.ic svg{width:25px;height:25px}.ic a:hover{transform:translateY(-5px);background:var(--blue);color:var(--on);box-shadow:0 14px 30px var(--sh),0 0 0 5px rgb(127 164 255/.25)}
+</style>
+<section id="habilidades"><div class="in">
+<h2><span class="pt">Habilidades</span><span class="en">Skills</span></h2>
+<div class="sk" id="slist"></div>
+<h3 class="sub"><span class="pt">Como eu trabalho</span><span class="en">How I work</span></h3>
+<div class="so" id="olist"></div>
+</div></section>
+</main>
+<footer id="contato"><div class="in">
+<h2><span class="pt">Vamos conversar</span><span class="en">Get in touch</span></h2>
+<p class="pt">Aberta a trabalhos freelance e de meio período, remotos ou híbridos, em desenvolvimento ou suporte técnico.</p>
+<p class="en">Open to freelance and part-time work, remote or hybrid, in development or IT support.</p>
+<div class="ic"><a href="mailto:marialuisagasaturnino@gmail.com" aria-label="E-mail" title="E-mail"><svg><use href="#mail"/></svg></a><a href="https://github.com/marialuisasaturnino" aria-label="GitHub" title="GitHub"><svg><use href="#gh"/></svg></a><a href="https://www.linkedin.com/in/maria-luisa-saturnino" aria-label="LinkedIn" title="LinkedIn"><svg><use href="#li"/></svg></a></div>
+</div></footer>
+
+<script>{
+// Para editar o site: mude os textos aqui. Cada par é [português, inglês].
+const two=([p,e])=>`<span class="pt">${p}</span><span class="en">${e}</span>`;
+const $=i=>document.getElementById(i);
+const G='https://github.com/marialuisasaturnino/';
+const projects=[
+{n:['STYLE','STYLE'],s:['E-commerce full stack','Full stack e-commerce'],k:['Em equipe','Team project'],img:'img/style.jpg',alt:'Página inicial do STYLE com categorias e produtos',
+ d:['Loja virtual de moda, projeto final do treinamento da EJCM.',"Online fashion store, the final project of EJCM's training program."],
+ did:[['Criei a página inicial e as telas de login e cadastro em React','Built the home page and the sign-in and sign-up screens in React'],['Desenvolvi rotas e controllers de produtos, categorias, pedidos e lista de desejos','Developed the routes and controllers for products, categories, orders and wishlist'],['Fiz a modelagem ER e ajustei os relacionamentos do banco','Made the ER model and refined the database relationships']],
+ t:['React','TypeScript','Node.js','Express','Prisma','PostgreSQL'],u:'https://github.com/byEduarda/TrabalhoFinal-EJCM2026.2'},
+{n:['Jogo de zumbis em C','Zombie game in C'],s:['Trabalho final de Programação 2, UFRJ','Programming 2 final project, UFRJ'],k:['Em equipe, como gerente','Team project, as manager'],img:'img/jogo.jpg',alt:'Tela do jogo com o mapa, zumbis e kits',
+ d:['Um entregador leva suprimentos médicos por uma cidade tomada por zumbis. Três fases, partidas salvas e ranking.','A courier delivers medical supplies in a city overrun by zombies. Three levels, saved games and a leaderboard.'],
+ did:[['Defini as estruturas de dados, os headers e o Makefile usados pelo grupo','Defined the data structures, headers and Makefile the team built on'],['Programei o ciclo da partida, com alocação dinâmica, e o carregamento validado do save binário','Coded the game life cycle, with dynamic memory allocation, and the validated loading of binary saves'],['Criei os zumbis que perseguem o jogador e a tela Como jogar','Created the zombies that chase the player and the How to play screen'],['Escrevi boa parte dos testes automáticos','Wrote much of the automated test suite'],['Organizei as tarefas, os branches e os pull requests','Organized tasks, branches and pull requests']],
+ t:['C','raylib','Make','Git'],u:G+'prog2-resident-evil'},
+{n:['Elektro API','Elektro API'],s:['API para uma loja de produtos','API for a product store'],k:['Individual','Solo'],
+ d:['API do treinamento da EJCM, feita por mim do banco às rotas.',"API from EJCM's training program, built by me from the database to the routes."],
+ did:[['Login com JWT e senhas protegidas com hash e salt','JWT login, with passwords protected by hash and salt'],['Validação de dados com Zod e envio de foto de perfil','Data validation with Zod and profile photo upload'],['Cadastro completo de usuários, produtos e categorias','Full create, read, update and delete for users, products and categories']],
+ t:['Node.js','Express','Prisma','PostgreSQL','Zod'],db:[['Usuario','nome, email, hash, salt, foto_perfil'],['Produto','nome, preco, id_categoria, id_usuario'],['Categoria','id_categoria, nome']],u:G+'AtividadeBackendEJCM'},
+{n:['Site de Compras','Shopping Website'],s:['Loja com compradores e vendedores','Store with buyers and sellers'],k:['Em dupla','Team of two'],img:'img/loja.jpg',alt:'Página inicial do Site de Compras',
+ d:['Projeto do curso técnico, com pesquisa, carrinho e área do vendedor.','Technical diploma project, with search, cart and a seller area.'],
+ did:[['Desenvolvi a interface','Built the interface'],['Modelei e criei o banco de dados, com usuários, produtos, carrinho e vendas','Modeled and created the database, with users, products, cart and sales']],
+ t:['PHP','MySQL','HTML','CSS'],u:G+'sitedecompras'},
+{n:['Agenda de Contatos','Contacts App'],s:['Aplicativo com API própria','Mobile app with its own API'],k:['Em trio','Team of three'],img:'img/agenda.jpg',tall:1,alt:'Tela da Agenda de Contatos com três contatos de exemplo',
+ d:['Aplicativo para criar, consultar, editar e excluir contatos, guardados em PostgreSQL.','App to create, view, edit and delete contacts, stored in PostgreSQL.'],
+ did:[['Desenvolvi o front-end do aplicativo',"Built the app's front end"],['Criei o banco de dados','Created the database']],
+ t:['React Native','Expo','Express','PostgreSQL'],u:G+'Pequenos-Projetos-com-React'}];
+$('plist').innerHTML=projects.map((p,i)=>`<article class="pj"><h3><button type="button" aria-expanded="false" aria-controls="p${i}"><span>${two(p.n)}<small>${two(p.s)}</small></span><span class="kind">${two(p.k)}</span><span class="arr"><svg><use href="#chev"/></svg></span></button></h3>
+<div class="fold" id="p${i}"><div><div class="bd${p.db?' solo':''}">${p.img?`<img class="${p.tall?'tall':''}" src="${p.img}" alt="${p.alt}">`:`<div class="db">${p.db.map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('')}</div>`}
+<div class="txt"><p>${two(p.d)}</p>${p.did?`<h4>${two(['O que eu fiz','What I did'])}</h4><ul>${p.did.map(x=>`<li>${two(x)}</li>`).join('')}</ul>`:''}<div class="tags">${p.t.map(x=>`<span>${x}</span>`).join('')}</div><a class="btn go" href="${p.u}"><svg><use href="#code"/></svg>${two(['Ver código','View code'])}</a></div></div></div></div></article>`).join('');
+$('plist').addEventListener('click',e=>{const b=e.target.closest('h3 button');if(b)b.setAttribute('aria-expanded',b.closest('.pj').classList.toggle('on'))});
+
+const xp=[
+[['Assessora de vendas','Sales associate'],'EJCM',['Desde out/2026','Since Oct 2026'],['Entrei na empresa júnior em set/2026. Atuo em vendas e participo do desenvolvimento do site da EJCM, um projeto interno.','I joined this student-run company in Sep 2026. I work in sales and contribute to the development of its website, an internal project.']],
+[['Membro do Centro Acadêmico de Informática','Member of the Informatics Student Union'],'UFRJ',['Desde 2026','Since 2026'],['Faço parte do centro acadêmico do meu curso.',"I'm part of the student union of my program."]],
+[['Estagiária de suporte técnico','IT support intern'],'UFCI/RJ',['set/2024 a nov/2025','Sep 2024 to Nov 2025'],['Prestei suporte técnico aos servidores da Divisão de Extensão.',"Provided technical support to the Extension Division's staff."]],
+[['Monitora de banco de dados','Database teaching assistant'],'UFCI/RJ',['2025','2025'],['Apoiei estudantes da disciplina durante todo o ano letivo.','Supported students in the course throughout the school year.']],
+[['Bolsista de iniciação científica, Meninas na Robótica','Research scholarship holder, Girls in Robotics'],'UFCI/RJ',['jun/2025 a nov/2025','Jun 2025 to Nov 2025'],['Ensinei eletrônica básica e Arduino a alunas do ensino fundamental.','Taught basic electronics and Arduino to elementary and middle school girls.']],
+[['Projeto Divulgação da Extensão','Extension outreach project'],'UFCI/RJ',0,['Apresentei a extensão da instituição em visitas às turmas, nas redes sociais e em um site.',"Presented the institution's community outreach programs through class visits, social media and a website."]],
+[['Quiosque de Informática','Computer kiosk'],'UFCI/RJ',0,['Cuidei da manutenção dos computadores e ajudei os alunos a usá-los.','Maintained the computers and helped students use them.']]];
+$('xlist').innerHTML=xp.map(([r,w,d,t])=>`<li><div class="c"><div><h3>${two(r)}</h3><span class="w">${w}</span></div>${d?`<time>${two(d)}</time>`:''}<p>${two(t)}</p></div></li>`).join('');
+
+const sk=[[['Banco de dados','Databases'],['SQL','PostgreSQL','MySQL',two(['Modelagem relacional','Relational modeling'])]],[['Back-end','Back end'],['Node.js','Express','Prisma','JWT','Zod','PHP']],[['Front-end e mobile','Front end and mobile'],['React','React Native','TypeScript','JavaScript','HTML','CSS']],[['Outras linguagens e ferramentas','Other languages and tools'],['Java','Python','C','Git','GitHub','Postman','Arduino']]];
+$('slist').innerHTML=sk.map(([h,t])=>`<div><h3>${two(h)}</h3><div class="tags">${t.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+const so=[[['Liderança e organização','Leadership and organization'],['No jogo em C, assumi a gerência com o prazo apertado, dividi as tarefas e acompanhei as entregas.','On the C game, I took over as manager on a tight deadline, assigned tasks and tracked progress.']],
+[['Comunicação','Communication'],['Falar em turmas sobre extensão e ser monitora me ensinou a explicar com clareza.','Speaking to classes about outreach programs and being a teaching assistant taught me to explain things clearly.']],
+[['Proatividade','Initiative'],['Quando algo está parado, tomo a frente e ajudo o grupo a começar.','When something is stuck, I step up and help the group get going.']],
+[['Abertura a feedback','Openness to feedback'],['Gosto de dar e receber, tanto o positivo quanto o negativo.','I like giving and receiving it, both positive and negative.']]];
+$('olist').innerHTML=so.map(([h,t])=>`<div><h3>${two(h)}</h3><p>${two(t)}</p></div>`).join('');
+
+const r=document.documentElement,store=(k,v)=>{try{localStorage.setItem(k,v)}catch{}},load=k=>{try{return localStorage.getItem(k)}catch{return null}};
+if(load('lang'))r.lang=load('lang');
+$('lang').addEventListener('click',()=>{r.lang=r.lang==='en'?'pt-BR':'en';store('lang',r.lang)});
+// Tema: clicar no sol deixa claro, clicar na lua deixa escuro. Pelo teclado, a chave alterna.
+const paint=m=>{r.dataset.mode=m;$('theme').setAttribute('aria-checked',m==='dark')};
+paint(load('mode')||r.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));
+$('theme').addEventListener('click',e=>{const b=$('theme').getBoundingClientRect();
+const m=e.detail?(e.clientX>b.left+b.width/2?'dark':'light'):(r.dataset.mode==='dark'?'light':'dark');paint(m);store('mode',m)});
+}</script>
+</body>
+</html>
